@@ -26,17 +26,17 @@ Flesh Explosion	技能	肉体爆裂
 Chief Administrative Officer	职务	首席行政官
 Public Security Bureau	组织	公安局
 Orc Great Warrior	称号	兽人大战士
-Alminus Merchant Guild	faction	阿尔米努斯商会
-Holy Knight Order	faction	圣骑士团
+Alminus Merchant Guild	组织	阿尔米努斯商会
+Holy Knight Order	组织	圣骑士团
 Stone of Resurrection	物品	重生之石
 Land of Dawn	地名	黎明之地
 Commander Jerome Saintred	人名	杰罗姆·圣特雷德指挥官
-Magic Tower Lord	place	魔法塔主
-Island of Beginnings	place	起始之岛
+Magic Tower Lord	地名	魔法塔主
+Island of Beginnings	地名	起始之岛
 Chief of Staff	职务	参谋长
 Clock Hand of Regret	物品	悔恨时针
 Sage of Eternal Life	人名	永生贤者
-White Shark Clan	faction	白鲨族
+White Shark Clan	组织	白鲨族
 Special Search Unit	组织	特别搜查队
 Gramps of Destruction	人名	破灭老爷子
 Green Tail Marsh	地名	绿尾沼泽
@@ -46,23 +46,23 @@ the Goblin Mask	物品	哥布林面具
 Dragon Word	术语	龙语
 Chaos Circuit	术语	混沌回路
 Soul Power	术语	灵魂之力
-Primordial Cell	skill	原始细胞
+Primordial Cell	技能	原始细胞
 Siren Queen	人名	塞罗女王
 Eternal Life	术语	永生
 Probabilistic Retaliation	技能	概率反击
-Repeated Slash	skill	连斩
-Super Regeneration	skill	超级再生
+Repeated Slash	技能	连斩
+Super Regeneration	技能	超级再生
 Abyssal Power	术语	深渊之力
 Iron Fortress	地名	铁壁要塞
-Concentrated Fire	skill	集火
-Soul Dive	skill	灵魂潜入
+Concentrated Fire	技能	集火
+Soul Dive	技能	灵魂潜入
 Hicurod Murad	人名	希库罗德·穆拉德
 Unspoken Command	技能	无声命令
 Living Armor	物品	活体铠甲
 Dragon Vein	地名	龙脉
 Netherworld Staff	物品	冥界法杖
 Soul Exhaustion	状态	灵魂枯竭
-Paralysis Poison	skill	麻痹毒药
+Paralysis Poison	技能	麻痹毒药
 Blood Citadel	地名	血色城塞
 Crowd Control	术语	群体控制
 Hook Arrow	物品	钩箭
@@ -77,10 +77,10 @@ Abyss Fog	地名	深渊雾
 Abyssal Goblin	生物	深渊哥布林
 Dark Curtain	术语	黑幕
 Dragon Orb	物品	龙之宝珠
-Extreme Charge	skill	极限冲锋
+Extreme Charge	技能	极限冲锋
 Transcendence Eye	物品	超越之眼
-Soul Barrier	skill	灵魂屏障
-Dejareu Clan	faction	德贾雷乌族
+Soul Barrier	技能	灵魂屏障
+Dejareu Clan	组织	德贾雷乌族
 Wave Connection	术语	波动连结
 the Executioner	人名	处刑人
 Bogus Reichmont	人名	波古斯·赖希蒙特
@@ -253,7 +253,7 @@ Library Island	地名	图书馆岛
 Black Mask	物品	黑面具
 the Fox	人名	狐狸
 Uncle Bear	人名	熊大叔
-Misplaced Trust	人名	错位的信任
+Mis地名d Trust	人名	错位的信任
 Leatlass Church	组织	莱塔拉斯教会
 the Goblin	人名	哥布林
 Rabbit Baron	人名	兔子男爵
