@@ -23,9 +23,9 @@ ID	缩略词	编号
 Treasure Vault	地名	宝库
 Undying Mark	技能	不死印记
 Flesh Explosion	技能	肉体爆裂
-Chief Administrative Officer	职务	首席行政官
+Chief Administrative Officer	称谓	首席行政官
 Public Security Bureau	组织	公安局
-Orc Great Warrior	称号	兽人大战士
+Orc Great Warrior	称谓	兽人大战士
 Alminus Merchant Guild	组织	阿尔米努斯商会
 Holy Knight Order	组织	圣骑士团
 Stone of Resurrection	物品	重生之石
@@ -33,7 +33,7 @@ Land of Dawn	地名	黎明之地
 Commander Jerome Saintred	人名	杰罗姆·圣特雷德指挥官
 Magic Tower Lord	地名	魔法塔主
 Island of Beginnings	地名	起始之岛
-Chief of Staff	职务	参谋长
+Chief of Staff	称谓	参谋长
 Clock Hand of Regret	物品	悔恨时针
 Sage of Eternal Life	人名	永生贤者
 White Shark Clan	组织	白鲨族
@@ -70,7 +70,7 @@ Magic Points	缩略词	魔力值
 Mendle Oil	物品	曼德尔油
 Sacrifice Mark	技能	献祭印记
 Undead Engraving	技能	亡灵刻印
-Unhealthy Contract	契约	恶性契约
+Unhealthy Contract	状态	恶性契约
 Vampire Guardian	生物	吸血鬼守卫
 War Machine	物品	战争机器
 Abyss Fog	地名	深渊雾
@@ -399,7 +399,7 @@ Great Temple	地名	大神殿
 Tree Island	地名	树岛
 World War	技能	世界大战
 Explorers Guild	组织	探索者公会
-Guild Master	职务	公会会长
+Guild Master	称谓	公会会长
 Heindel Order	组织	海因德尔教团
 Hekz Clan	组织	赫克茨族
 Paladin Order	组织	圣骑士团
@@ -417,7 +417,7 @@ Burning Forest	地名	燃烧森林
 Ancient Language	技能	古代语
 Aribeten Clan	组织	阿里贝滕族
 Barbarian Clan	组织	野蛮人族
-Clan Head	职务	族长
+Clan Head	称谓	族长
 Dejawi Clan	组织	德贾尔维族
 Aribeona River	地名	阿里维奥娜河
 Human Island	地名	人类岛
